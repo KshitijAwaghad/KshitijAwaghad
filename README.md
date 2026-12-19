@@ -87,17 +87,6 @@ I'm a developer who enjoys building clean, fast, and user-friendly web applicati
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KshitijAwaghad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KshitijAwaghad&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=KshitijAwaghad&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm open to software engineering internships, open-source collaborations, and side projects. Reach out if you'd like to collaborate or chat about tech.
