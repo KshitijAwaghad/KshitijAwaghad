@@ -95,7 +95,7 @@ I'm open to software engineering internships, open-source collaborations, and si
   <br/>
   <a href="https://www.linkedin.com/in/kshitijawaghad"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/k5hitij_5"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kshitijavaghad255@gmail.com"><img src="https://img.shields.io/badge/Gmail-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kshitijawaghad255@gmail.com"><img src="https://img.shields.io/badge/Gmail-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <br/><br/>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
