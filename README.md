@@ -6,7 +6,7 @@
   </a>
   <br/><br/>
 
-  <a href="https://k5hitijdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-203a43?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://kshitijawaghad.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-203a43?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/kshitijawaghad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/k5hitij_5"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </div>
