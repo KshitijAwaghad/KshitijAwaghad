@@ -63,30 +63,6 @@ I'm a developer who enjoys building clean, fast, and user-friendly web applicati
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/KshitijAwaghad/ExpenseWise">ExpenseWise</a></h3>
-      <p>A full-stack, responsive personal finance tracker built with modern web technologies to monitor daily spending and balance insights.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <br/><br/>
-      <a href="https://github.com/KshitijAwaghad/ExpenseWise">🔗 View Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/KshitijAwaghad/k5hitij.dev">k5hitij.dev</a></h3>
-      <p>A minimal, modern personal portfolio showcasing projects, stack, and writing, built with Next.js 14, TypeScript, and Tailwind CSS.</p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-      <br/><br/>
-      <a href="https://k5hitijdev.vercel.app/">🚀 Live Site</a>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🤝 Let's Connect
 
 I'm open to software engineering internships, open-source collaborations, and side projects. Reach out if you'd like to collaborate or chat about tech.
